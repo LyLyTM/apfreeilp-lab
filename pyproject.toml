@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apfreeilp-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for binary optimality in the ILP formulation of three-term arithmetic-progression-free sets: backtracking certification, nonbinary gap, exact LP relaxation, k>3 analogues"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["apfreeilp_lab"]
